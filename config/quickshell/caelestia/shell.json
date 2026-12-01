@@ -1,0 +1,16 @@
+{
+    "background": {
+        "wallpaperEnabled": true,
+        "desktopClock": {
+            "enabled": false
+        },
+        "depthClock": {
+            "enabled": true,
+            "depthEffect": false,
+            "mode": "auto",
+            "style": "ios",
+            "size": "mini",
+            "model": "birefnet-general"
+        }
+    }
+}
